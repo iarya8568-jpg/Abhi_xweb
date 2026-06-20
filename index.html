@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Dev | Creative Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <header class="navbar">
+        <div class="logo">⚡ CODE<span>X</span></div>
+        <nav>
+            <a href="#hero" class="nav-link active">Home</a>
+            <a href="#work" class="nav-link">Projects</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#connect" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="section">
+            <div class="hero-content">
+                <span class="badge">👋 Welcome To My Space</span>
+                <h1>Turning Code Into <br><span class="gradient-text">Visual Magic.</span></h1>
+                <p>I build clean, responsive, and beautiful interfaces using HTML, CSS, and JavaScript.</p>
+                <div class="hero-btns">
+                    <a href="#work" class="btn primary-btn">Explore Work</a>
+                    <a href="#connect" class="btn secondary-btn">Let's Talk</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="section">
+            <div class="section-header">
+                <span class="sub-title">My Creations</span>
+                <h2 class="section-title">Recent Projects</h2>
+            </div>
+            <div class="project-grid">
+                <div class="project-card">
+                    <span class="tags">HTML • CSS • JS</span>
+                    <h3>Interactive Quiz Web App</h3>
+                    <p>A fun, animated quiz game with dynamic score tracking and colorful UI states.</p>
+                    <a href="#" class="card-link">Live Preview <span>→</span></a>
+                </div>
+                <div class="project-card">
+                    <span class="tags">HTML • CSS</span>
+                    <h3>Product Landing Page</h3>
+                    <p>A modern, high-conversion layout with smooth scrolling and beautiful imagery grids.</p>
+                    <a href="#" class="card-link">View Layout <span>→</span></a>
+                </div>
+                <div class="project-card">
+                    <span class="tags">HTML • CSS • JS</span>
+                    <h3>Dynamic Music Player UI</h3>
+                    <p>A sleek dark-themed music controller with custom CSS animations and play/pause logic.</p>
+                    <a href="#" class="card-link">Check Code <span>→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="section-header">
+                <span class="sub-title">My Toolkit</span>
+                <h2 class="section-title">Tech Stack</h2>
+            </div>
+            <div class="skills-wrapper">
+                <div class="skill-box html-tag">HTML5</div>
+                <div class="skill-box css-tag">CSS3</div>
+                <div class="skill-box js-tag">JavaScript</div>
+                <div class="skill-box responsive-tag">Responsive Design</div>
+                <div class="skill-box git-tag">Git & GitHub</div>
+            </div>
+        </section>
+
+        <section id="connect" class="section">
+            <div class="connect-card">
+                <h2>Got an Idea? <br>Let's Make it <span class="gradient-text">Real.</span></h2>
+                <p>Drop a message, my inbox is always open.</p>
+
+                <form id="portfolio-form" class="contact-form">
+                    <input type="text" name="name" placeholder="Your Name" required class="form-input">
+                    <input type="email" name="email" placeholder="Your Email" required class="form-input">
+                    <textarea name="message" placeholder="Your Message" required class="form-input textarea"></textarea>
+                    <button type="submit" id="submit-btn" class="btn primary-btn submit-btn">Send Message</button>
+                    <p id="form-status" style="margin-top: 15px; font-weight: 600; font-size: 0.95rem;"></p>
+                </form>
+
+                <div class="socials">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
